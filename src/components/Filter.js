@@ -1,5 +1,6 @@
 import React from "react";
 
+// Filter component used to filter movies by title and rating
 const Filter = ({ setTitleFilter, setRateFilter }) => {
   return (
     <div>
@@ -11,7 +12,7 @@ const Filter = ({ setTitleFilter, setRateFilter }) => {
 
       <input
         type="number"
-        placeholder="Search by rating"
+        placeholder="Search by minimum rating"
         onChange={(e) => setRateFilter(e.target.value)}
       />
     </div>

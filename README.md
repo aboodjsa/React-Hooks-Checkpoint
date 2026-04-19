@@ -1,81 +1,121 @@
-# Movie App (React Hooks Project)
+#  React Router Movie App
 
-## Project Description
-This project is a simple Movie App built using React.  
-The application allows users to view a list of movies, filter them by title or rating, and add new movies.
+##  Project Overview
 
-This project demonstrates the use of React components, props, and React Hooks such as useState.
+This project is a movie application built using **React**, **React Hooks**, and **React Router DOM**.
+
+It allows users to:
+
+* View a list of movies
+* Filter movies by title and rating
+* Add new movies
+* Navigate to a movie details page
+* Watch movie trailers
 
 ---
 
 ## Features
 
-- Display a list of movies
-- Each movie contains:
-  - Title
-  - Description
-  - Poster Image
-  - Rating
-- Filter movies by:
-  - Title
-  - Rating
-- Add new movies dynamically
+* Display default movies
+* Add new movies dynamically
+* Filter movies by title
+* Filter movies by minimum rating
+* Click on a movie card to open its details page
+* Watch embedded movie trailers
+* Navigate back to the home page
 
 ---
 
-## Components
+##  Movie Object Structure
 
-The project contains the following components:
+Each movie contains:
+
+* id
+* title
+* description
+* posterURL
+* rating
+* trailer (YouTube embed link)
+
+---
+
+##  Components
 
 ### MovieCard
-Displays the information of a single movie including the poster, title, description, and rating.
+
+Displays:
+
+* Poster
+* Title
+* Description
+* Rating
 
 ### MovieList
-Displays a list of movies by mapping through the movies array and rendering MovieCard components.
+
+Displays all movies using `.map()`
 
 ### Filter
-Provides input fields to filter movies by title or rating.
+
+Filters movies by:
+
+* Title
+* Rating
+
+### MovieDescription
+
+Shows:
+
+* Full description
+* Trailer video
+* Back button
 
 ---
 
-## Technologies Used
+##  Technologies Used
 
-- React
-- JavaScript
-- HTML
-- CSS
-- React Hooks (useState)
+* React
+* React Hooks (useState)
+* React Router DOM
+* JavaScript
+* CSS
 
 ---
 
-## How to Run the Project
+## Routing
 
-1. Clone the repository
-https://github.com/aboodjsa/React-Hooks-Checkpoint.git
+* `/` → Home page
+* `/movie/:id` → Movie details page
 
+---
 
-2. Navigate into the project folder
+##  How to Run
 
-cd movie-app
-
-
-3. Install dependencies
-
+```bash
+git clone https://github.com/aboodjsa/React-Router-Checkpoint.git
+cd React-Router-Checkpoint
 npm install
-
-
-4. Start the project
-
+npm install react-router-dom
 npm start
+```
 
+App runs on:
 
-The application will run at:
-
+```
 http://localhost:3000
-
+```
 
 ---
 
-## Author
+## Learning Goals
 
-Created as part of a React checkpoint project.
+* Using React Hooks
+* Working with props
+* Building reusable components
+* Implementing routing
+* Creating multi-page React apps
+
+---
+
+##  Author
+
+Abood Jamal — React Router Checkpoint
